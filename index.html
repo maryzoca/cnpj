@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta CNPJ Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
+</head>
+<body>
+
+    <div class="card">
+        <h1>🏢 Consultor de Empresas</h1>
+        <p>Insira o CNPJ para obter os dados atualizados.</p>
+        
+        <div class="search-box">
+            <input type="text" id="cnpjInput" placeholder="00.000.000/0000-00" maxlength="18">
+            <button onclick="consultarCNPJ()" id="btnBusca">Buscar</button>
+        </div>
+
+        <div id="loader" class="hidden">Carregando...</div>
+
+        <div id="resultado" class="hidden">
+            <div class="info-grid" id="dadosConteudo">
+                </div>
+            <button onclick="gerarPDF()" class="btn-pdf">📥 Baixar Relatório PDF</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
